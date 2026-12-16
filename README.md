@@ -17,8 +17,8 @@ Active queue management substantially reduced congested RTT compared with FIFO. 
 ## Repository structure
 
 - `experiments/`: all three original Python experiment drivers (unchanged): [fairness](experiments/bsp_fairness_experiment.py), [capacity and latency](experiments/bsp_capacity_latency_experiment.py), and [packet loss](experiments/bsp_packet_loss_experiment.py).
-- `results/common_window/` (pending import): recalculated nominal-window receiver metrics used in the revised report.
-- `results/verification/` (pending import): original full-receiver-window verified data; do not combine these metrics with the common-window metrics without accounting for the difference.
+- `results/common_window/`: recalculated nominal-window receiver metrics used in the revised report.
+- `results/verification/`: original full-receiver-window verified data; do not combine these metrics with the common-window metrics without accounting for the difference.
 
 ## Running the experiments
 
@@ -32,4 +32,20 @@ Use an isolated Linux test environment with Mininet, Open vSwitch, iperf3, iprou
 
 ## Repository status
 
-Private academic portfolio repository. All three original experiment scripts are included. Full processed trial and aggregate CSV archives are pending import. The complete raw archive and final report remain excluded pending sharing review.
+Private academic portfolio repository. All three original experiment scripts are included. Full processed trial and aggregate CSV archives are included below. The complete raw archive and final report remain excluded pending sharing review.
+
+<!-- bsp-archive-index -->
+## Archived processed results and additional figures
+
+- [Common-window aggregates](results/common_window/BSP_Common_Window_Aggregates.csv)
+- [Common-window trials](results/common_window/BSP_Common_Window_Verified_Trials.csv)
+- [Full receiver-window aggregates](results/verification/BSP_S3_Verified_Aggregates.csv)
+- [Full receiver-window trials](results/verification/BSP_S3_Verified_Trials.csv)
+
+The following figures were newly plotted from the archived processed CSV files. Error bars indicate sample standard deviations; the fairness figure uses the full receiver observation window, while the goodput figure uses the fixed 20-second window. Do not mix the two receiver definitions.
+
+![Receiver goodput](figures/capacity-goodput.png)
+
+![Flow fairness](figures/flow-fairness.png)
+
+![Congested RTT](figures/congested-rtt.png)
