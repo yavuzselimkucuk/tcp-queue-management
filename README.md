@@ -24,6 +24,12 @@ Active queue management substantially reduced congested RTT compared with FIFO. 
 
 Use an isolated Linux test environment with Mininet, Open vSwitch, iperf3, iproute2 (`tc`) and ping installed. Root privileges are required. Inspect the scripts and parameters before running them; they modify emulated network queue configurations. The October packet-loss driver has a known drop-counter parsing limitation; archived counters were recalculated separately in the original analysis. Exact independent wire-rate validation was not performed.
 
+## Results preview
+
+![Congested RTT comparison](figures/congested-rtt.svg)
+
+[Selected latency campaign metrics (CSV)](results/latency-preview.csv). RTT means and sample SDs are taken from the verified aggregates; receiver goodput is from the corresponding fixed-window aggregate table. This is a portfolio extract, not the full dataset.
+
 ## Repository status
 
 Private academic portfolio repository. Original experiment scripts and processed results are prepared separately for upload. The complete raw archive and final report remain excluded pending sharing review.
